@@ -3042,7 +3042,7 @@
 				)
 			)
 		)
-		(property "Value" "10n C0G"
+		(property "Value" "10n 25V C0G"
 			(at 90.932 149.352 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3371,7 +3371,7 @@
 				)
 			)
 		)
-		(property "Value" "10n C0G"
+		(property "Value" "10n 25V C0G"
 			(at 132.842 176.022 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3462,7 +3462,7 @@
 				)
 			)
 		)
-		(property "Value" "10n C0G"
+		(property "Value" "10n 25V C0G"
 			(at 90.932 176.022 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3552,7 +3552,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1u C0G"
+		(property "Value" "100n 25V C0G"
 			(at 74.93 45.466 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3643,7 +3643,7 @@
 				)
 			)
 		)
-		(property "Value" "10n C0G"
+		(property "Value" "10n 25V C0G"
 			(at 132.842 149.352 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4789,7 +4789,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10n C0G"
+		(property "Value" "10n 25V C0G"
 			(at 72.39 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
