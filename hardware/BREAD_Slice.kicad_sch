@@ -8524,6 +8524,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 62.23 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "766a2e42-9241-46e8-ba83-c178ff8e0475")
 		)
@@ -8849,6 +8860,17 @@
 				)
 			)
 		)
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 62.23 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d96a997-232e-43ee-b261-6a270fd83c5e")
 		)
@@ -9079,7 +9101,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
 			(at 40.64 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9091,6 +9113,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 40.64 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AP63205WU-7"
 			(at 40.64 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11076,7 +11109,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/inductor/J(E)TE243A-9104_PDF_INDUCTOR"
 			(at 62.23 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11088,6 +11121,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 62.23 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFE322520FD-4R7M=P2"
 			(at 62.23 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11330,6 +11374,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 72.39 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1C226M160AB"
 			(at 72.39 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -12219,6 +12274,17 @@
 				)
 			)
 		)
+		(property "MPN" "C3216X5R1E226M160AB"
+			(at 31.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0b70c10d-85ee-4794-95b4-885b63f14d17")
 		)
@@ -12531,6 +12597,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 22.86 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 22.86 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -13075,7 +13152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 25.4 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -13087,6 +13164,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 25.4 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-071KL"
 			(at 25.4 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -13154,7 +13242,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 21.59 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -13166,6 +13254,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 21.59 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 21.59 125.73 90)
 			(hide yes)
 			(show_name no)

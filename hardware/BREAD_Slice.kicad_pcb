@@ -6281,7 +6281,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1u X7R"
+		(property "Value" "100n 50V X7R"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "c26d4573-1f96-4ab7-bda2-08ea958580ef")
@@ -6323,6 +6323,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1af1481-c4e3-4801-b2b8-0f43233a5219")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8631,6 +8642,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1E226M160AB"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f0344ffc-e5c8-43d6-8b78-22bcca224a3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -8957,7 +8982,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -8975,6 +9000,19 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "4c9b07a4-da73-4676-9a47-42c98f5eca4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "AP63205WU-7"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "80b47e44-0c8b-4bd3-b908-92f7aa3faafa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9612,6 +9650,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fbf412ce-e0fb-49f2-957a-713021d799f0")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -10943,7 +10994,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -10970,6 +11021,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-07300KL"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0eb6c9f2-8603-4c09-9927-73dfb38a82c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/6de3a3fd-790e-4d94-a2c4-e38a1720a215/b4be3e89-c973-410a-83e0-79ddc30d0de5")
 		(sheetname "/TPS7A4901-5VA/")
 		(sheetfile "tps7a4901.kicad_sch")
@@ -11177,6 +11241,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d57fb8a2-b608-4c48-96f3-8dbcc81b9a2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -11544,6 +11622,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ac391948-7bdd-4feb-a549-62ed0488a22c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/32d4b980-678b-4a51-a970-9fff003bbb30")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -11869,7 +11961,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -11901,6 +11993,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "31a7174b-1b6c-4558-ad64-fc081053b5fd")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -12053,6 +12158,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7ae33ddd-d673-42bf-8a5b-ea53d15befb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -12378,7 +12497,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -12405,6 +12524,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6beb7721-0d02-4e50-a113-29945eb04763")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/6de3a3fd-790e-4d94-a2c4-e38a1720a215/839b3fe9-3699-4a4d-95b1-4cecaa676f09")
 		(sheetname "/TPS7A4901-5VA/")
 		(sheetfile "tps7a4901.kicad_sch")
@@ -12583,7 +12715,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -12615,6 +12747,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c35d3a3e-9a8b-4c00-afcf-22918c2f4e5f")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -12738,7 +12883,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/inductor/J(E)TE243A-9104_PDF_INDUCTOR"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -12767,6 +12912,20 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "MPN" "DFE322520FD-4R7M=P2"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c1985f9a-b092-41e5-ab53-7365a1f87008")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/aa9de001-57be-438d-986c-720fcbdf25a1")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -12933,7 +13092,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10u X7R"
+		(property "Value" "10u 25V X7R"
 			(at 0 -1.68 180)
 			(layer "B.Fab")
 			(uuid "5573d1ca-4c63-415f-8966-788dfdd72981")
@@ -12972,6 +13131,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X7R1E106K160AB"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4494d20e-ee5d-4025-89b7-cd32ca3ddaf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/6de3a3fd-790e-4d94-a2c4-e38a1720a215/280979d7-7960-4673-869c-4b207aeaf2ce")
 		(sheetname "/TPS7A4901-5VA/")
 		(sheetfile "tps7a4901.kicad_sch")
@@ -13092,7 +13264,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -13119,6 +13291,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-0722KL"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "54b26942-9ef9-4369-8980-dd6c1bbda87b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/6de3a3fd-790e-4d94-a2c4-e38a1720a215/c10c2d16-c7b6-45b3-8e68-db279698ef72")
 		(sheetname "/TPS7A4901-5VA/")
 		(sheetfile "tps7a4901.kicad_sch")

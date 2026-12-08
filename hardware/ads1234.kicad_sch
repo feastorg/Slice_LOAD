@@ -4451,7 +4451,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u X7R"
+		(property "Value" "100n 50V X7R"
 			(at 126.492 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4485,6 +4485,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 124.46 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 124.46 27.94 0)
 			(hide yes)
 			(show_name no)

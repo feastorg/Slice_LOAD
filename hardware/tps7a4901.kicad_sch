@@ -1327,25 +1327,25 @@
 		(dnp no)
 		(uuid "280979d7-7960-4673-869c-4b207aeaf2ce")
 		(property "Reference" "C11"
-			(at 116.84 112.522 0)
+			(at 121.92 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "10u X7R"
-			(at 119.126 115.062 0)
+		(property "Value" "10u 25V X7R"
+			(at 121.92 115.062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
@@ -1371,6 +1371,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.38 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X7R1E106K160AB"
 			(at 119.38 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -1520,7 +1531,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 189.23 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -1532,6 +1543,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 189.23 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 189.23 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -1679,7 +1701,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 189.23 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1691,6 +1713,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 189.23 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07300KL"
 			(at 189.23 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1944,7 +1977,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 189.23 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1956,6 +1989,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 189.23 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0722KL"
 			(at 189.23 95.25 0)
 			(hide yes)
 			(show_name no)
