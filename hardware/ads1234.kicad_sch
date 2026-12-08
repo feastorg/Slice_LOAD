@@ -5,7 +5,7 @@
 	(uuid "8370c03b-1d1f-4f65-9cc2-4001f40d7b03")
 	(paper "A4")
 	(title_block
-		(title "BREAD Slice / Load Cell Amplifier / SLC_LOAD")
+		(title "SLC_LOAD G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 	)
