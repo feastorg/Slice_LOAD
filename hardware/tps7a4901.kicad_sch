@@ -1429,7 +1429,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10u X7R"
+		(property "Value" "10u 16V X5R"
 			(at 203.708 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1440,7 +1440,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 203.2 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1463,6 +1463,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 203.2 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 203.2 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1600,7 +1611,7 @@
 				)
 			)
 		)
-		(property "Value" "10n X7R"
+		(property "Value" "10n 50V X7R"
 			(at 125.222 103.251 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1610,7 +1621,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1633,6 +1644,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 128.27 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB103"
 			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1875,7 +1897,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10n X7R"
+		(property "Value" "10n 50V X7R"
 			(at 179.07 96.5135 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1886,7 +1908,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1909,6 +1931,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 176.53 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB103"
 			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)

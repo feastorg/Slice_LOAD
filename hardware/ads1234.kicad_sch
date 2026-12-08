@@ -2988,7 +2988,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 123.19 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -3000,6 +3000,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 123.19 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 123.19 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -3159,7 +3170,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 81.28 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3171,6 +3182,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 81.28 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 81.28 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3238,7 +3260,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 81.28 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -3250,6 +3272,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 81.28 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 81.28 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -3317,7 +3350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 81.28 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -3329,6 +3362,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 81.28 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 81.28 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -3760,7 +3804,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 123.19 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3772,6 +3816,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 123.19 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 123.19 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3840,7 +3895,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 81.28 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -3852,6 +3907,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 81.28 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 81.28 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4059,7 +4125,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n 50V X7R"
 			(at 58.674 36.576 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4069,7 +4135,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.5348 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -4092,6 +4158,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 63.5 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 63.5 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4160,7 +4237,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 123.19 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4172,6 +4249,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 123.19 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 123.19 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4239,7 +4327,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 123.19 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -4251,6 +4339,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 123.19 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 123.19 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -4633,7 +4732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 77.47 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4645,6 +4744,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 77.47 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 77.47 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4746,7 +4856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 81.28 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4758,6 +4868,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 81.28 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 81.28 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4956,7 +5077,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47"
+		(property "Value" "47R"
 			(at 147.32 50.419 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4967,7 +5088,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 146.05 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4978,7 +5099,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 146.05 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4990,6 +5111,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 146.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0747RL"
 			(at 146.05 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5059,7 +5191,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47"
+		(property "Value" "47R"
 			(at 129.54 56.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5070,7 +5202,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 128.27 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5081,7 +5213,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 128.27 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5093,6 +5225,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 128.27 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0747RL"
 			(at 128.27 54.61 0)
 			(hide yes)
 			(show_name no)
