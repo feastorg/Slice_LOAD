@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "685f6b88-334a-4f47-946d-56d45b358557")
 	(paper "A4")
+	(title_block
+		(title "SLC_LOAD G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Device:C_Small"
 			(pin_numbers
@@ -768,9 +773,9 @@
 		)
 		(uuid "1b008a8f-a006-4cc6-a4b2-ccc428e87cf8")
 	)
-	(text "VOUT = Vfb * (1 + R1/R2)\nR1_5V_A_CHOSEN_EQUIV = 322.000 kΩ\nVOUT_5V = 5.001 V\n\n"
+	(text "VOUT = Vfb * (1 + R1/R2), Vfb = 1.185 V\nR1 = R9 + R10 = 300 kΩ + 22 kΩ = 322 kΩ\nR2 = R11 = 100 kΩ\nVOUT = 1.185 * (1 + 322 / 100) = 5.001 V"
 		(exclude_from_sim no)
-		(at 176.784 122.428 0)
+		(at 121.92 121.666 0)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -778,17 +783,6 @@
 			(justify left)
 		)
 		(uuid "212ecec4-e74b-4d16-85cc-4c0215dea82d")
-	)
-	(text "* see notebook in documentation \ndirectory for complete calculations"
-		(exclude_from_sim no)
-		(at 139.7 83.058 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify left)
-		)
-		(uuid "659e8c45-c48e-4b99-b3ad-c7c5b1be4055")
 	)
 	(text "Connect EPAD to \nGND plane using \nmultiple vias"
 		(exclude_from_sim no)
@@ -1333,25 +1327,25 @@
 		(dnp no)
 		(uuid "280979d7-7960-4673-869c-4b207aeaf2ce")
 		(property "Reference" "C11"
-			(at 116.84 112.522 0)
+			(at 121.92 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "10u X7R"
-			(at 119.126 115.062 0)
+		(property "Value" "10u 25V X7R"
+			(at 121.92 115.062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
@@ -1377,6 +1371,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.38 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X7R1E106K160AB"
 			(at 119.38 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -1424,7 +1429,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10u X7R"
+		(property "Value" "10u 16V X5R"
 			(at 203.708 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1435,7 +1440,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 203.2 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1458,6 +1463,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 203.2 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 203.2 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1526,7 +1542,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 189.23 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -1538,6 +1554,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 189.23 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 189.23 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -1584,7 +1611,7 @@
 				)
 			)
 		)
-		(property "Value" "10n X7R"
+		(property "Value" "10n 50V X7R"
 			(at 125.222 103.251 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1594,7 +1621,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1617,6 +1644,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 128.27 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB103"
 			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1685,7 +1723,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 189.23 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1697,6 +1735,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 189.23 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07300KL"
 			(at 189.23 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1848,7 +1897,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10n X7R"
+		(property "Value" "10n 50V X7R"
 			(at 179.07 96.5135 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1859,7 +1908,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1882,6 +1931,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 176.53 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB103"
 			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1950,7 +2010,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
 			(at 189.23 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1962,6 +2022,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 189.23 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0722KL"
 			(at 189.23 95.25 0)
 			(hide yes)
 			(show_name no)
