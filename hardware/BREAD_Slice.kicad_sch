@@ -14050,7 +14050,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 25.4 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -14151,7 +14151,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 21.59 125.73 90)
 			(hide yes)
 			(show_name no)
