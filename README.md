@@ -51,16 +51,15 @@ The schematic's tables: G0/G1 = 00, 01, 10, 11 give a gain of 1, 2, 64,
 ## Status
 
 - Built: not yet built. The silkscreen title reads
-  `BREAD Slice / Load Cell / Amplifier / SLC_LOAD / R1 11-2026`.
+  `BREAD Slice / Load Cell / Amplifier / SLC_LOAD / G3 r1 12-2026`.
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts; a break-off tab sits partly in front of D1.
 - Tested: no bench records yet.
 - Known issues:
   [#2](https://github.com/feastorg/Slice_LOAD/issues/2) (r2: close the
   GND slots under the ADC bus and finish the excitation feed),
-  [#5](https://github.com/feastorg/Slice_LOAD/issues/5) (the U3 sheet
-  note points to a notebook that is no longer in the repo),
   [#9](https://github.com/feastorg/Slice_LOAD/issues/9) (core v1
-  follow-ups: buck values, input parts, packages, part numbers and silk
-  title).
+  follow-ups).
 
 ## Use
 

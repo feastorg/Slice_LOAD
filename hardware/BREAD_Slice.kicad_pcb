@@ -604,6 +604,32 @@
 				)
 			)
 		)
+		(property "MPN" "A000005"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e294237-b01d-4c7c-b39c-bbd9fa12b6a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bf8722f-2f87-43d8-9879-cff8b731ad73")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Arduino*Nano*")
 		(path "/00000000-0000-0000-0000-00005fcad89b")
 		(sheetname "/")
@@ -1336,6 +1362,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7bc8d4e8-565c-4666-995d-880b76729ec6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PPTC101LGBN-RC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0b59d2c-141d-4b34-bce2-4887c9238197")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2364747-b303-4469-b73f-49074aaaec57")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2620,7 +2672,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2644,11 +2696,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d61acb71-266c-4f74-8341-bed4a9729686")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9eb10e1e-f335-40d1-92f8-45485238d808")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2833,7 +2898,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2857,11 +2922,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8d75e35b-c8b9-4ac3-839c-b5c56a1a34f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6caf183d-c3f0-42e8-b9db-a49e99386a94")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3046,7 +3124,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3070,11 +3148,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "64ce4db3-07a3-4802-b84d-b66c04721524")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "494af705-fbf6-4805-93c5-75c41427371e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3259,7 +3350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3283,11 +3374,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a0812abe-0716-42d5-82f2-35c46a528560")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad5285d4-cdfa-4f9e-98bc-c6d4b620e8ba")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3472,7 +3576,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3496,11 +3600,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "af4c86a6-37e4-40d2-b14e-402c5526ed79")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c8f62a3-2161-4a3c-bb78-2c278fa7e92e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3685,7 +3802,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3709,11 +3826,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a9231078-00f2-46e2-8716-28d9192270eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bc7dbe4-559c-4cd5-b370-aee500d9ebbd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3898,7 +4028,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/C0603C103J3GACTU?lang=en"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3922,11 +4052,24 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C103J3GACTU"
+		(property "MPN" "GRM1885C1H103JA01D"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "49bb3bc4-6a30-42cc-a124-6a4440a13054")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C85973"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a14dc8dc-7b7b-4a12-a13a-8ccb8877b9a2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4111,7 +4254,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/C0603C103J3GACTU?lang=en"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4135,11 +4278,24 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C103J3GACTU"
+		(property "MPN" "GRM1885C1H103JA01D"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1a34b7e0-4d85-40e7-af3f-edf7bd0f82e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C85973"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fb9c978-1c6a-4770-9f77-354d7c414516")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4798,6 +4954,32 @@
 				)
 			)
 		)
+		(property "MPN" "20223"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "059ade92-32f6-4013-b653-74111baf6b25")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e3890d9-ff22-4895-9e33-884f17be3268")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/9bde192a-e3b9-4c6a-b6e9-963702fd7da0")
 		(sheetname "/")
@@ -5240,7 +5422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5264,11 +5446,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d3b477b8-0132-40b2-aebe-c8b7cfa25b38")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3283e337-9f65-4d6a-8602-a4850a0e3f76")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5476,6 +5671,32 @@
 				)
 			)
 		)
+		(property "MPN" "WS2812B-4020"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90166406-7c94-4ebb-bb71-99b25ee5d1be")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c5a1018-520a-4607-87c2-af33d997f4ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5ccc19f9-5973-4c59-b7b0-807c4913baf4")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -5641,7 +5862,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/C0603C103J3GACTU?lang=en"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5665,11 +5886,24 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C103J3GACTU"
+		(property "MPN" "GRM1885C1H103JA01D"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "009d480d-e29e-45a6-81dd-49e3e8a1192f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C85973"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fafa7b82-b0ce-4475-a795-c9a89640029d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6169,7 +6403,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6193,11 +6427,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7d787fab-834a-45fd-aa31-716eb121eeea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48ec5a9f-b375-4cd7-9180-5d3ea458526a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6398,6 +6645,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "89d1493d-dd17-49d2-820b-f3e6595423fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "20223"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d7c68be-b915-4e2e-a76b-53484df80c35")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e015673-026b-4f0e-9756-387685e66616")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6847,7 +7120,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/C0603C103J3GACTU?lang=en"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6871,11 +7144,24 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C103J3GACTU"
+		(property "MPN" "GRM1885C1H103JA01D"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d2f854fd-796b-427e-92d0-dfef6a81f429")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C85973"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "768a42d2-1a06-4ec9-bb93-0226d9f07883")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7201,6 +7487,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "861349f0-0337-4a90-8214-74a5bcb714e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/750db89f-8b40-4cde-930a-58e7ceb323d5/e7de32f7-b8fa-4995-a746-773c6bede0dd")
 		(sheetname "/Strain Gauge ADC 4-Ch/")
 		(sheetfile "ads1234.kicad_sch")
@@ -7333,6 +7632,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4dc4bf66-e4bc-4fb0-b37d-561dc0e84cd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "20223"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daac3416-5eba-4f14-959a-8d61563cde1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9c0fdab-18c8-4262-9847-f05eff7437d4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7798,6 +8123,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dc5a4698-a5c5-40e5-af8b-b825b8b53070")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "ADS1234IPW"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34a1b618-2337-4d3d-a8d0-10bd8d61697b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C67224"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e010fce-80ec-48ce-b96c-a14db2e8d15c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8297,7 +8648,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/C0603C103J3GACTU?lang=en"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8321,11 +8672,24 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C103J3GACTU"
+		(property "MPN" "GRM1885C1H103JA01D"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c737dde4-b023-4874-93c0-3e8b987b1b63")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C85973"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e93e6c0-913d-4331-9208-c55e2595343c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8510,7 +8874,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8534,11 +8898,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fb56c46a-9a5b-4c81-98fb-0e576e96a47b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4f5e38c-ac03-448e-9bfe-719c5ef643b9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8739,6 +9116,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dfdf8f6d-9968-4b78-9d96-503faf819f58")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "20223"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b53ad892-99de-4d43-ac18-9e8a8c9c7f8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00772aaa-77ca-476e-a3f7-6b405277b688")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9188,7 +9591,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9212,11 +9615,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e06c1b0b-4146-4d65-af01-531a9dd80211")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c39ecf9-1467-4767-b86f-ce0dfe885052")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9529,12 +9945,26 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "C3216X5R1E226M160AB"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f0344ffc-e5c8-43d6-8b78-22bcca224a3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "47000a1c-4197-4227-be4d-ded8133614bc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9748,11 +10178,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CC0805KRX7R9BB103"
+		(property "MPN" "CL21B103KBANNNC"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "3c5550a8-cfa7-4505-aa80-fcb16040d58b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C1710"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "26bf4bca-c26c-4df0-b52b-18fb7517e88e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10074,6 +10518,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "80b47e44-0c8b-4bd3-b908-92f7aa3faafa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2071056"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "efe1adca-bc12-4640-91de-e2d41033522e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10704,6 +11162,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2b6457bc-6ffb-4a8d-9cec-861bea5873cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/fad968eb-f5e2-4a08-8954-e237898b71ee")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -10823,7 +11295,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10849,11 +11321,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-0747RL"
+		(property "MPN" "0805W8F470JT5E"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "df0d0c9f-262c-413c-a4f6-2993954392da")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C17714"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7d630ed0-e057-4512-a503-e98ade2a06cd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11002,6 +11488,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "94c944b2-2c56-41c1-89f3-30798fe05a23")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "TPS7A4901DGNR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "640ecf87-0ad9-43d8-9cec-e139b4ecb977")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C16430"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "809f9660-ca56-43ea-a061-19056716f305")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11633,7 +12147,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -11659,11 +12173,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-0747RL"
+		(property "MPN" "0805W8F470JT5E"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "5094336b-4b2f-4c91-ad0b-9639766a98e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C17714"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8f20e01b-e443-49b7-902a-beae0c354ba1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11819,11 +12347,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CC0805KRX7R9BB103"
+		(property "MPN" "CL21B103KBANNNC"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f1bda444-c8fc-4e36-a220-2bb9b2509858")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C1710"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7ea7b086-249f-4f0a-a4d3-b855a0bd9a76")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11953,7 +12495,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -11979,11 +12521,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-07300KL"
+		(property "MPN" "0805W8F3003T5E"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0eb6c9f2-8603-4c09-9927-73dfb38a82c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C17616"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ff4b1c77-e16a-4575-b4e4-63fa97801cd1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12199,12 +12755,26 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CC1206KRX7R9BB104"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d57fb8a2-b608-4c48-96f3-8dbcc81b9a2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "06743afc-7e36-44f2-bcb5-a485c0d1b11d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12392,7 +12962,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/C1206C104J3GACTU?lang=en"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -12418,11 +12988,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "C1206C104J3GACTU"
+		(property "MPN" "FN31N104J500EPG"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d66ad712-20ef-4479-9519-df34f88558f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2874765"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2ca29039-350c-428d-93ab-cce1bb510349")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12580,12 +13164,26 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "C3216X5R1C226M160AB"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "ac391948-7bdd-4feb-a549-62ed0488a22c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "17abd573-ef70-4f40-b634-24d3febf717b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12799,11 +13397,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "C2012X5R1C106K085AC"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6f61663d-39d3-4957-b4c8-bbaa931127d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cf7f4eba-c42e-4fbd-aa79-8499bb5b6179")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12933,7 +13545,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -12970,11 +13582,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL"
+		(property "MPN" "0805W8F1001T5E"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "31a7174b-1b6c-4558-ad64-fc081053b5fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aaf64cb4-62e7-47cc-a22d-569446c54679")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13129,12 +13755,26 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "C3216X5R1C226M160AB"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "7ae33ddd-d673-42bf-8a5b-ea53d15befb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "db107d36-6f63-46b0-9d6c-ca20d48c8e41")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13361,6 +14001,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "39669f10-1b7a-4f75-b8ce-06eeaf8a04fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/750db89f-8b40-4cde-930a-58e7ceb323d5/e53a0c5a-01fb-4201-8437-f86657106f53")
 		(sheetname "/Strain Gauge ADC 4-Ch/")
@@ -13482,7 +14136,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -13508,11 +14162,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6beb7721-0d02-4e50-a113-29945eb04763")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "25eb9e98-7578-426b-a335-2f7941186b95")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13700,7 +14368,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13737,11 +14405,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c35d3a3e-9a8b-4c00-afcf-22918c2f4e5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fc4e40ab-8937-46b2-9ee3-5ca610da5296")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13902,6 +14584,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c1985f9a-b092-41e5-ab53-7365a1f87008")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2045343"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2bb6c761-2918-44e2-9367-a4838e2c4215")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14115,11 +14811,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "C3216X7R1E106K160AB"
+		(property "MPN" "1206B106K250CT"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "4494d20e-ee5d-4025-89b7-cd32ca3ddaf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2443257"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0e1ac5a8-375f-42d5-b434-6522b62962f5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14249,7 +14959,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/pyu-rc_group_51_rohs_l"
+		(property "Datasheet" ""
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -14275,11 +14985,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-0722KL"
+		(property "MPN" "0805W8F2202T5E"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "54b26942-9ef9-4369-8980-dd6c1bbda87b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C17560"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e2e7b787-5427-490c-845f-bc37b0df7b30")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14593,17 +15317,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "4260f0a8-ef1b-41f3-bf98-9e2ac46a984a")
-	)
-	(gr_text "${SOURCE_STAMP}"
-		(at 155.8 52 0)
-		(layer "F.SilkS")
-		(uuid "60a39159-4f0a-56bc-8390-8f0252069ee5")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
 	)
 	(gr_text "SH"
 		(at 185.65 105.82 0)
@@ -14945,6 +15658,17 @@
 				(thickness 0.15)
 			)
 			(justify left)
+		)
+	)
+	(gr_text "${SOURCE_STAMP}"
+		(at 155.8 52 0)
+		(layer "F.SilkS")
+		(uuid "60a39159-4f0a-56bc-8390-8f0252069ee5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
 	(gr_text "LED"
@@ -17357,15 +18081,7 @@
 		(uuid "9409a055-446e-40fa-89e9-335a4ee9a374")
 	)
 	(via
-		(at 143.83 82.635)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GNDA")
-		(uuid "4f95b24a-e742-4a8c-a700-89f15db50b01")
-	)
-	(via
-		(at 143.83 80.67)
+		(at 144.46 80.06)
 		(size 0.5)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -17381,7 +18097,45 @@
 		)
 		(filling no)
 		(net "GNDA")
-		(uuid "4fa914bf-9f8f-40ae-b0e9-85ea445f5ec1")
+		(uuid "325cea6a-443e-43ab-8138-ddb347e0720b")
+	)
+	(via
+		(at 143.2 80.06)
+		(size 0.5)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GNDA")
+		(uuid "42e25c13-631f-4e79-8f39-5c7e461a80b9")
+	)
+	(via
+		(at 143.2 83.25)
+		(size 0.5)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GNDA")
+		(uuid "55462d25-8d86-4e6c-adc4-a06f46a74d03")
 	)
 	(via
 		(at 143.83 80.06)
@@ -17403,10 +18157,11 @@
 		(uuid "5f45a99c-737b-4db1-b6d4-0d7ce5f93935")
 	)
 	(via
-		(at 143.83 81.66)
+		(at 144.46 83.25)
 		(size 0.5)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
+		(free yes)
 		(capping no)
 		(covering
 			(front no)
@@ -17418,7 +18173,7 @@
 		)
 		(filling no)
 		(net "GNDA")
-		(uuid "ab685ee6-98aa-4d9e-a3eb-ff26c2f54571")
+		(uuid "76bacdd6-8f11-4600-ad8b-b042660b8937")
 	)
 	(via
 		(at 143.83 83.25)
@@ -17462,6 +18217,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GNDA")
 		(uuid "ff8f6644-a53a-423b-bcc3-4aad7ffb47d9")
+	)
+	(segment
+		(start 143.2 80.06)
+		(end 144.46 80.06)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "GNDA")
+		(uuid "0d297abc-6fca-409d-832f-425a24f0b9de")
 	)
 	(segment
 		(start 139.2 84.935)
@@ -17510,6 +18273,14 @@
 		(layer "B.Cu")
 		(net "GNDA")
 		(uuid "89126c39-e9cd-4b38-b702-45970de1b5db")
+	)
+	(segment
+		(start 143.2 83.25)
+		(end 144.46 83.25)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "GNDA")
+		(uuid "8e370c85-7dba-4485-9f7f-6e42c95f7b74")
 	)
 	(segment
 		(start 145.9255 82.635)
@@ -18746,7 +19517,7 @@
 				(xy 183.399456 80.62728) (xy 183.39 80.534711) (xy 183.389999 80.534709) (xy 183.389999 80.534703)
 				(xy 183.389998 80.5347) (xy 183.389995 80.534693) (xy 183.389984 80.534636) (xy 183.389937 80.534516)
 				(xy 183.380034 80.504632) (xy 183.334814 80.368166) (xy 183.242712 80.218844) (xy 183.118656 80.094788)
-				(xy 183.006009 80.025307) (xy 182.996048 80.019163) (xy 182.969335 80.002686) (xy 182.969313 80.002678)
+				(xy 183.006009 80.025307) (xy 183.006003 80.025303) (xy 182.969335 80.002686) (xy 182.969313 80.002678)
 				(xy 182.950809 79.996547) (xy 182.950808 79.996547) (xy 182.811265 79.950307) (xy 182.808445 79.949141)
 				(xy 182.802792 79.947499) (xy 182.700019 79.937) (xy 182.70001 79.937) (xy 181.299998 79.937) (xy 181.299981 79.937001)
 				(xy 181.285959 79.938433) (xy 181.197198 79.9475) (xy 181.197193 79.947501) (xy 181.197032 79.947556)
@@ -19052,7 +19823,7 @@
 				(xy 153.642661 80.435895) (xy 153.642663 80.435894) (xy 153.642666 80.435894) (xy 153.645375 80.434772)
 				(xy 153.653833 80.431273) (xy 153.653876 80.431251) (xy 153.80654 80.368016) (xy 153.80654 80.368015)
 				(xy 153.806547 80.368013) (xy 153.954035 80.269464) (xy 154.079464 80.144035) (xy 154.178013 79.996547)
-				(xy 154.184177 79.981667) (xy 154.245893 79.832668) (xy 154.245894 79.832666) (xy 154.256402 79.779842)
+				(xy 154.184177 79.981667) (xy 154.23976 79.847475) (xy 154.245894 79.832666) (xy 154.256402 79.779842)
 				(xy 154.280074 79.660828) (xy 154.2805 79.658872) (xy 154.2805 79.481125) (xy 154.280074 79.479169)
 				(xy 154.245896 79.307341) (xy 154.245893 79.307332) (xy 154.178016 79.143459) (xy 154.178009 79.143446)
 				(xy 154.079464 78.995965) (xy 154.079461 78.995961) (xy 154.079456 78.995955) (xy 153.954043 78.870542)
@@ -19112,34 +19883,36 @@
 				(xy 144.895765 80.025305) (xy 144.895763 80.025307) (xy 144.895761 80.025308) (xy 144.78056 80.111549)
 				(xy 144.780553 80.111555) (xy 144.780546 80.111563) (xy 144.750994 80.151039) (xy 144.726039 80.175993)
 				(xy 144.707834 80.189621) (xy 144.655568 80.212379) (xy 144.651992 80.213025) (xy 144.629948 80.215)
-				(xy 144.08 80.215) (xy 143.58 80.215) (xy 143.169096 80.215) (xy 143.102057 80.195315) (xy 143.056302 80.142511)
-				(xy 143.046358 80.073353) (xy 143.056301 80.039489) (xy 143.062777 80.025308) (xy 143.065583 80.019164)
-				(xy 143.069988 80.004166) (xy 143.085328 79.933667) (xy 143.090353 79.898723) (xy 143.0955 79.826771)
-				(xy 143.0955 79.703629) (xy 143.115185 79.63659) (xy 143.167989 79.590835) (xy 143.237147 79.580891)
-				(xy 143.258497 79.585921) (xy 143.352302 79.617005) (xy 143.352309 79.617006) (xy 143.455019 79.627499)
-				(xy 143.579999 79.627499) (xy 144.08 79.627499) (xy 144.20496 79.627499) (xy 144.204972 79.627499)
-				(xy 144.204986 79.627498) (xy 144.307697 79.617005) (xy 144.474119 79.561858) (xy 144.474124 79.561856)
-				(xy 144.623345 79.469815) (xy 144.747315 79.345845) (xy 144.839356 79.196624) (xy 144.839358 79.196619)
-				(xy 144.894505 79.030197) (xy 144.894506 79.03019) (xy 144.904999 78.927486) (xy 144.905 78.927473)
-				(xy 144.905 78.4775) (xy 144.08 78.4775) (xy 144.08 79.627499) (xy 143.579999 79.627499) (xy 143.58 79.627498)
-				(xy 143.58 77.9775) (xy 144.08 77.9775) (xy 144.904999 77.9775) (xy 144.904999 77.527528) (xy 144.904998 77.527513)
-				(xy 144.894505 77.424802) (xy 144.839358 77.25838) (xy 144.839356 77.258375) (xy 144.747315 77.109154)
-				(xy 144.623345 76.985184) (xy 144.474124 76.893143) (xy 144.474119 76.893141) (xy 144.47411 76.893138)
-				(xy 144.307699 76.837994) (xy 144.307694 76.837993) (xy 144.204991 76.8275) (xy 144.204986 76.8275)
-				(xy 144.08 76.8275) (xy 144.08 77.9775) (xy 143.58 77.9775) (xy 143.58 76.8275) (xy 143.455025 76.8275)
-				(xy 143.455009 76.827501) (xy 143.352308 76.837993) (xy 143.3523 76.837994) (xy 143.258504 76.869076)
-				(xy 143.188676 76.871478) (xy 143.128634 76.835746) (xy 143.097441 76.773226) (xy 143.0955 76.75137)
-				(xy 143.0955 75.210007) (xy 147.895 75.210007) (xy 147.895 75.21001) (xy 147.895 75.210013) (xy 147.895 75.26)
-				(xy 148.87 75.26) (xy 149.37 75.26) (xy 150.344999 75.26) (xy 150.344999 75.210028) (xy 150.344998 75.210013)
-				(xy 150.334505 75.107302) (xy 150.279358 74.94088) (xy 150.279356 74.940875) (xy 150.187315 74.791654)
-				(xy 150.063345 74.667684) (xy 149.914124 74.575643) (xy 149.914119 74.575641) (xy 149.91411 74.575638)
-				(xy 149.747699 74.520494) (xy 149.747694 74.520493) (xy 149.644991 74.51) (xy 149.644986 74.51)
-				(xy 149.37 74.51) (xy 149.37 75.26) (xy 148.87 75.26) (xy 148.87 74.51) (xy 148.595037 74.51) (xy 148.595029 74.51)
-				(xy 148.595019 74.51) (xy 148.595006 74.510001) (xy 148.492304 74.520493) (xy 148.492302 74.520494)
-				(xy 148.325887 74.575638) (xy 148.325879 74.575641) (xy 148.325877 74.575642) (xy 148.325875 74.575643)
-				(xy 148.226394 74.637003) (xy 148.176652 74.667685) (xy 148.052685 74.791652) (xy 147.960641 74.940879)
-				(xy 147.960638 74.940888) (xy 147.905494 75.107299) (xy 147.905493 75.107304) (xy 147.895 75.210007)
-				(xy 143.0955 75.210007) (xy 143.0955 65.761299) (xy 176.6495 65.761299) (xy 176.6495 65.938699)
+				(xy 144.08 80.215) (xy 143.58 80.215) (xy 143.15183 80.215) (xy 143.116889 80.209975) (xy 143.10189 80.20557)
+				(xy 143.043144 80.167827) (xy 143.041957 80.166458) (xy 143.014477 80.111583) (xy 143.012832 80.104021)
+				(xy 143.01 80.077668) (xy 143.01 79.925405) (xy 143.021672 79.872885) (xy 143.033552 79.847475)
+				(xy 143.03356 79.847458) (xy 143.060653 79.775801) (xy 143.065323 79.759897) (xy 143.069992 79.744001)
+				(xy 143.073369 79.72848) (xy 143.08533 79.673507) (xy 143.085332 79.673491) (xy 143.08544 79.672996)
+				(xy 143.118927 79.611674) (xy 143.18025 79.57819) (xy 143.24561 79.581651) (xy 143.290335 79.596471)
+				(xy 143.352299 79.617004) (xy 143.3523 79.617004) (xy 143.352302 79.617005) (xy 143.352309 79.617006)
+				(xy 143.455019 79.627499) (xy 143.579999 79.627499) (xy 144.08 79.627499) (xy 144.20496 79.627499)
+				(xy 144.204972 79.627499) (xy 144.204986 79.627498) (xy 144.307697 79.617005) (xy 144.474119 79.561858)
+				(xy 144.474124 79.561856) (xy 144.623345 79.469815) (xy 144.747315 79.345845) (xy 144.839356 79.196624)
+				(xy 144.839358 79.196619) (xy 144.894505 79.030197) (xy 144.894506 79.03019) (xy 144.904999 78.927486)
+				(xy 144.905 78.927473) (xy 144.905 78.4775) (xy 144.08 78.4775) (xy 144.08 79.627499) (xy 143.579999 79.627499)
+				(xy 143.58 79.627498) (xy 143.58 77.9775) (xy 144.08 77.9775) (xy 144.904999 77.9775) (xy 144.904999 77.527528)
+				(xy 144.904998 77.527513) (xy 144.894505 77.424802) (xy 144.839358 77.25838) (xy 144.839356 77.258375)
+				(xy 144.747315 77.109154) (xy 144.623345 76.985184) (xy 144.474124 76.893143) (xy 144.474119 76.893141)
+				(xy 144.47411 76.893138) (xy 144.307699 76.837994) (xy 144.307694 76.837993) (xy 144.204991 76.8275)
+				(xy 144.204986 76.8275) (xy 144.08 76.8275) (xy 144.08 77.9775) (xy 143.58 77.9775) (xy 143.58 76.8275)
+				(xy 143.455025 76.8275) (xy 143.455009 76.827501) (xy 143.352308 76.837993) (xy 143.3523 76.837994)
+				(xy 143.258504 76.869076) (xy 143.188676 76.871478) (xy 143.128634 76.835746) (xy 143.097441 76.773226)
+				(xy 143.0955 76.75137) (xy 143.0955 75.210007) (xy 147.895 75.210007) (xy 147.895 75.21001) (xy 147.895 75.210013)
+				(xy 147.895 75.26) (xy 148.87 75.26) (xy 149.37 75.26) (xy 150.344999 75.26) (xy 150.344999 75.210028)
+				(xy 150.344998 75.210013) (xy 150.334505 75.107302) (xy 150.279358 74.94088) (xy 150.279356 74.940875)
+				(xy 150.187315 74.791654) (xy 150.063345 74.667684) (xy 149.914124 74.575643) (xy 149.914119 74.575641)
+				(xy 149.91411 74.575638) (xy 149.747699 74.520494) (xy 149.747694 74.520493) (xy 149.644991 74.51)
+				(xy 149.644986 74.51) (xy 149.37 74.51) (xy 149.37 75.26) (xy 148.87 75.26) (xy 148.87 74.51) (xy 148.595037 74.51)
+				(xy 148.595029 74.51) (xy 148.595019 74.51) (xy 148.595006 74.510001) (xy 148.492304 74.520493)
+				(xy 148.492302 74.520494) (xy 148.325887 74.575638) (xy 148.325879 74.575641) (xy 148.325877 74.575642)
+				(xy 148.325875 74.575643) (xy 148.226394 74.637003) (xy 148.176652 74.667685) (xy 148.052685 74.791652)
+				(xy 147.960641 74.940879) (xy 147.960638 74.940888) (xy 147.905494 75.107299) (xy 147.905493 75.107304)
+				(xy 147.895 75.210007) (xy 143.0955 75.210007) (xy 143.0955 65.761299) (xy 176.6495 65.761299) (xy 176.6495 65.938699)
 				(xy 176.684099 66.112646) (xy 176.684101 66.112653) (xy 176.684106 66.112667) (xy 176.751977 66.276526)
 				(xy 176.751985 66.276544) (xy 176.751994 66.276559) (xy 176.850536 66.424036) (xy 176.850537 66.424037)
 				(xy 176.850542 66.424043) (xy 176.975955 66.549456) (xy 176.975961 66.549461) (xy 176.975965 66.549464)
@@ -19355,22 +20128,23 @@
 			(layer "B.Cu")
 			(pts
 				(xy 142.483106 40.180023) (xy 142.498104 40.184427) (xy 142.556855 40.222172) (xy 142.558042 40.223541)
-				(xy 142.585518 40.278402) (xy 142.587163 40.28596) (xy 142.59 40.312331) (xy 142.59 79.826771) (xy 142.584975 79.861715)
-				(xy 142.58057 79.876713) (xy 142.542827 79.935456) (xy 142.541458 79.936643) (xy 142.486597 79.964119)
-				(xy 142.479039 79.965764) (xy 142.452668 79.968601) (xy 142.077949 79.968601) (xy 142.043013 79.963578)
-				(xy 142.017771 79.956166) (xy 141.965026 79.92487) (xy 141.6923 79.652143) (xy 141.671148 79.623887)
-				(xy 141.663656 79.610166) (xy 141.648804 79.541906) (xy 141.648933 79.540097) (xy 141.668297 79.481904)
-				(xy 141.672481 79.475392) (xy 141.689116 79.454751) (xy 141.797709 79.346159) (xy 141.797709 79.346158)
-				(xy 141.797712 79.346156) (xy 141.889814 79.196834) (xy 141.944999 79.030297) (xy 141.9555 78.927509)
-				(xy 141.955499 78.91562) (xy 141.958924 78.886677) (xy 141.965587 78.85892) (xy 141.975674 78.831578)
-				(xy 142.038884 78.707525) (xy 142.099709 78.520326) (xy 142.11626 78.415826) (xy 142.1305 78.325922)
-				(xy 142.1305 78.129077) (xy 142.099709 77.934673) (xy 142.038881 77.747467) (xy 142.038879 77.747464)
-				(xy 142.038879 77.747462) (xy 142.007073 77.685041) (xy 141.975674 77.623417) (xy 141.965588 77.596076)
-				(xy 141.958923 77.568316) (xy 141.955499 77.539374) (xy 141.955499 77.527508) (xy 141.955499 77.527498)
-				(xy 141.955498 77.527481) (xy 141.944999 77.424703) (xy 141.944998 77.4247) (xy 141.934368 77.39262)
-				(xy 141.889814 77.258166) (xy 141.797712 77.108844) (xy 141.673656 76.984788) (xy 141.524334 76.892686)
-				(xy 141.366265 76.840307) (xy 141.363445 76.839141) (xy 141.357792 76.837499) (xy 141.255019 76.827)
-				(xy 141.25501 76.827) (xy 140.504998 76.827) (xy 140.50498 76.827001) (xy 140.504972 76.827001)
+				(xy 142.585518 40.278402) (xy 142.587163 40.28596) (xy 142.59 40.312331) (xy 142.59 79.56662) (xy 142.584976 79.601559)
+				(xy 142.575635 79.633367) (xy 142.559763 79.667316) (xy 142.534913 79.704507) (xy 142.478344 79.841076)
+				(xy 142.47834 79.841091) (xy 142.476307 79.85131) (xy 142.464565 79.884593) (xy 142.457321 79.898441)
+				(xy 142.408814 79.948714) (xy 142.40243 79.95235) (xy 142.341062 79.968601) (xy 142.077949 79.968601)
+				(xy 142.043013 79.963578) (xy 142.017771 79.956166) (xy 141.965026 79.92487) (xy 141.6923 79.652143)
+				(xy 141.671148 79.623887) (xy 141.663656 79.610166) (xy 141.648804 79.541906) (xy 141.648933 79.540097)
+				(xy 141.668297 79.481904) (xy 141.672481 79.475392) (xy 141.689116 79.454751) (xy 141.797709 79.346159)
+				(xy 141.797709 79.346158) (xy 141.797712 79.346156) (xy 141.889814 79.196834) (xy 141.944999 79.030297)
+				(xy 141.9555 78.927509) (xy 141.955499 78.91562) (xy 141.958924 78.886677) (xy 141.965587 78.85892)
+				(xy 141.975674 78.831578) (xy 142.038884 78.707525) (xy 142.099709 78.520326) (xy 142.11626 78.415826)
+				(xy 142.1305 78.325922) (xy 142.1305 78.129077) (xy 142.099709 77.934673) (xy 142.038881 77.747467)
+				(xy 142.038879 77.747464) (xy 142.038879 77.747462) (xy 142.007073 77.685041) (xy 141.975674 77.623417)
+				(xy 141.965588 77.596076) (xy 141.958923 77.568316) (xy 141.955499 77.539374) (xy 141.955499 77.527508)
+				(xy 141.955499 77.527498) (xy 141.955498 77.527481) (xy 141.944999 77.424703) (xy 141.944998 77.4247)
+				(xy 141.934368 77.39262) (xy 141.889814 77.258166) (xy 141.797712 77.108844) (xy 141.673656 76.984788)
+				(xy 141.524334 76.892686) (xy 141.366265 76.840307) (xy 141.363445 76.839141) (xy 141.357792 76.837499)
+				(xy 141.255019 76.827) (xy 141.25501 76.827) (xy 140.504998 76.827) (xy 140.50498 76.827001) (xy 140.504972 76.827001)
 				(xy 140.504953 76.827003) (xy 140.402197 76.8375) (xy 140.402193 76.837501) (xy 140.402032 76.837556)
 				(xy 140.23567 76.892684) (xy 140.235657 76.892689) (xy 140.143575 76.949487) (xy 140.112312 76.963243)
 				(xy 140.099279 76.966939) (xy 140.080392 76.972295) (xy 140.046562 76.977) (xy 139.904666 76.977)
@@ -19403,18 +20177,18 @@
 				(xy 140.446703 80.949736) (xy 140.451047 80.990137) (xy 140.451758 81.003393) (xy 140.451758 81.016609)
 				(xy 140.451047 81.029864) (xy 140.446601 81.071216) (xy 140.4466 81.071236) (xy 140.4466 81.14267)
 				(xy 140.441575 81.177614) (xy 140.43717 81.192612) (xy 140.399427 81.251355) (xy 140.398058 81.252542)
-				(xy 140.343197 81.280018) (xy 140.335639 81.281663) (xy 140.309268 81.2845) (xy 140.180997 81.2845)
-				(xy 140.057646 81.309036) (xy 140.045437 81.310238) (xy 140.038964 81.312202) (xy 140.02886 81.318382)
-				(xy 140.022891 81.320855) (xy 140.02288 81.320857) (xy 140.022881 81.320859) (xy 139.918191 81.364222)
-				(xy 139.803449 81.44089) (xy 139.803448 81.440891) (xy 139.258767 81.985573) (xy 139.230516 82.006722)
-				(xy 139.207428 82.01933) (xy 139.147998 82.0345) (xy 138.674998 82.0345) (xy 138.67498 82.034501)
-				(xy 138.674972 82.034501) (xy 138.674953 82.034503) (xy 138.572197 82.045) (xy 138.572193 82.045001)
-				(xy 138.572032 82.045056) (xy 138.405667 82.100185) (xy 138.405665 82.100186) (xy 138.405663 82.100187)
-				(xy 138.374819 82.119212) (xy 138.25634 82.19229) (xy 138.13229 82.31634) (xy 138.040187 82.465662)
-				(xy 138.040152 82.46577) (xy 137.9953 82.601123) (xy 137.986852 82.614069) (xy 137.985365 82.62863)
-				(xy 137.984542 82.634881) (xy 137.984359 82.638476) (xy 137.9745 82.734973) (xy 137.9745 83.334998)
-				(xy 137.974503 83.335045) (xy 137.985 83.437796) (xy 137.985003 83.437804) (xy 137.98507 83.438007)
-				(xy 138.003308 83.493045) (xy 138.024368 83.556601) (xy 138.040186 83.604334) (xy 138.127713 83.746239)
+				(xy 140.343197 81.280018) (xy 140.335639 81.281663) (xy 140.309268 81.2845) (xy 140.181001 81.2845)
+				(xy 140.109705 81.298681) (xy 140.109706 81.298682) (xy 140.074055 81.305773) (xy 140.074056 81.305774)
+				(xy 140.057651 81.309037) (xy 140.057646 81.309037) (xy 140.055631 81.309438) (xy 140.045668 81.31142)
+				(xy 139.918191 81.364223) (xy 139.803449 81.44089) (xy 139.803448 81.440891) (xy 139.258767 81.985573)
+				(xy 139.230516 82.006722) (xy 139.207428 82.01933) (xy 139.147998 82.0345) (xy 138.674998 82.0345)
+				(xy 138.67498 82.034501) (xy 138.674972 82.034501) (xy 138.674953 82.034503) (xy 138.572197 82.045)
+				(xy 138.572193 82.045001) (xy 138.572032 82.045056) (xy 138.405667 82.100185) (xy 138.405665 82.100186)
+				(xy 138.405663 82.100187) (xy 138.374819 82.119212) (xy 138.25634 82.19229) (xy 138.13229 82.31634)
+				(xy 138.040187 82.465662) (xy 138.040152 82.46577) (xy 137.9953 82.601123) (xy 137.986852 82.614069)
+				(xy 137.985365 82.62863) (xy 137.984542 82.634881) (xy 137.984359 82.638476) (xy 137.9745 82.734973)
+				(xy 137.9745 83.334998) (xy 137.974503 83.335045) (xy 137.978185 83.371083) (xy 137.985 83.437796)
+				(xy 137.985001 83.437799) (xy 138.028605 83.569384) (xy 138.040186 83.604334) (xy 138.127713 83.746239)
 				(xy 138.132289 83.753657) (xy 138.256346 83.877714) (xy 138.261455 83.882823) (xy 138.26132 83.882957)
 				(xy 138.267755 83.888995) (xy 138.280386 83.903039) (xy 138.31058 83.966047) (xy 138.301918 84.035373)
 				(xy 138.300512 84.038609) (xy 138.267965 84.082926) (xy 138.266755 84.083974) (xy 138.261853 84.08758)
@@ -19523,32 +20297,31 @@
 				(xy 124.940586 79.487427) (xy 124.992807 79.557185) (xy 124.992809 79.557187) (xy 124.996154 79.560085)
 				(xy 124.995929 79.560344) (xy 125.017611 79.582026) (xy 125.025928 79.593135) (xy 125.050349 79.658598)
 				(xy 125.0355 79.726872) (xy 125.035494 79.726883) (xy 125.03367 79.730223) (xy 124.997722 79.771112)
-				(xy 124.996808 79.771776) (xy 124.980224 79.781939) (xy 124.946788 79.798975) (xy 124.904597 79.820474)
-				(xy 124.904596 79.820475) (xy 124.87139 79.844601) (xy 124.757225 79.927547) (xy 124.749844 79.93168)
-				(xy 123.124788 81.556737) (xy 123.096538 81.577886) (xy 123.086611 81.583307) (xy 123.018338 81.598161)
-				(xy 122.952873 81.573747) (xy 122.911 81.517815) (xy 122.908313 81.510609) (xy 122.9005 81.467289)
-				(xy 122.9005 47.12828) (xy 122.905521 47.093352) (xy 122.906081 47.091442) (xy 122.908364 47.083669)
-				(xy 122.946134 47.024891) (xy 123.009688 46.995862) (xy 123.078847 47.005802) (xy 123.126107 47.043623)
-				(xy 123.128786 47.047152) (xy 123.14212 47.069121) (xy 123.170094 47.12828) (xy 123.184994 47.15979)
-				(xy 123.185002 47.159805) (xy 123.185005 47.15981) (xy 123.185011 47.15982) (xy 123.437991 47.581187)
-				(xy 123.438002 47.581203) (xy 123.73 47.975801) (xy 123.930063 48.196477) (xy 123.930064 48.196477)
-				(xy 124.060006 48.339807) (xy 124.060009 48.339809) (xy 124.060012 48.339813) (xy 124.423998 48.6697)
-				(xy 124.818998 48.962399) (xy 124.82218 48.964353) (xy 124.823065 48.964838) (xy 125.24 49.2149)
-				(xy 125.684 49.425) (xy 126.147 49.5905) (xy 126.623 49.7098) (xy 127.109 49.7819) (xy 127.6 49.806)
-				(xy 128.091 49.7819) (xy 128.577 49.7098) (xy 129.053 49.5905) (xy 129.516 49.425) (xy 129.96 49.2149)
-				(xy 130.381 48.9624) (xy 130.776 48.6697) (xy 131.13575 48.343652) (xy 131.135971 48.34347) (xy 131.13966 48.340108)
-				(xy 131.139993 48.339807) (xy 131.139996 48.339803) (xy 131.14 48.3398) (xy 131.140352 48.339411)
-				(xy 131.143669 48.335772) (xy 131.143844 48.335559) (xy 131.47 47.9758) (xy 131.762 47.5812) (xy 132.015 47.1598)
-				(xy 132.225 46.7157) (xy 132.391 46.2532) (xy 132.51 45.7766) (xy 132.582 45.2907) (xy 132.606 44.8)
-				(xy 132.582 44.3093) (xy 132.51 43.8234) (xy 132.391 43.3468) (xy 132.225 42.8843) (xy 132.015 42.4402)
-				(xy 132.014997 42.440194) (xy 131.764457 42.022891) (xy 131.764007 42.022073) (xy 131.762316 42.019315)
-				(xy 131.761952 42.018715) (xy 131.761257 42.017757) (xy 131.76075 42.017044) (xy 131.759896 42.015956)
-				(xy 131.470003 41.624204) (xy 131.470002 41.624203) (xy 131.47 41.6242) (xy 131.140739 41.261015)
-				(xy 131.140124 41.260324) (xy 131.140002 41.2602) (xy 130.776 40.930298) (xy 130.544334 40.758631)
-				(xy 130.381001 40.6376) (xy 130.380991 40.637594) (xy 130.380406 40.637243) (xy 130.009036 40.414509)
-				(xy 129.981664 40.392237) (xy 129.973997 40.383924) (xy 129.943016 40.321298) (xy 129.950811 40.251865)
-				(xy 129.994836 40.197717) (xy 129.995799 40.197055) (xy 130.046628 40.176739) (xy 130.04789 40.176537)
-				(xy 130.067359 40.175) (xy 142.44817 40.175)
+				(xy 124.996808 79.771776) (xy 124.980224 79.781939) (xy 124.904595 79.820475) (xy 124.876221 79.841091)
+				(xy 124.757225 79.927547) (xy 124.749844 79.93168) (xy 123.124788 81.556737) (xy 123.096538 81.577886)
+				(xy 123.086611 81.583307) (xy 123.018338 81.598161) (xy 122.952873 81.573747) (xy 122.911 81.517815)
+				(xy 122.908313 81.510609) (xy 122.9005 81.467289) (xy 122.9005 47.12828) (xy 122.905521 47.093352)
+				(xy 122.906081 47.091442) (xy 122.908364 47.083669) (xy 122.946134 47.024891) (xy 123.009688 46.995862)
+				(xy 123.078847 47.005802) (xy 123.126107 47.043623) (xy 123.128786 47.047152) (xy 123.14212 47.069121)
+				(xy 123.170094 47.12828) (xy 123.184994 47.15979) (xy 123.185002 47.159805) (xy 123.185005 47.15981)
+				(xy 123.185011 47.15982) (xy 123.437991 47.581187) (xy 123.438002 47.581203) (xy 123.73 47.975801)
+				(xy 123.930063 48.196477) (xy 123.930064 48.196477) (xy 124.060006 48.339807) (xy 124.060009 48.339809)
+				(xy 124.060012 48.339813) (xy 124.423998 48.6697) (xy 124.818998 48.962399) (xy 124.82218 48.964353)
+				(xy 124.823065 48.964838) (xy 125.24 49.2149) (xy 125.684 49.425) (xy 126.147 49.5905) (xy 126.623 49.7098)
+				(xy 127.109 49.7819) (xy 127.6 49.806) (xy 128.091 49.7819) (xy 128.577 49.7098) (xy 129.053 49.5905)
+				(xy 129.516 49.425) (xy 129.96 49.2149) (xy 130.381 48.9624) (xy 130.776 48.6697) (xy 131.13575 48.343652)
+				(xy 131.135971 48.34347) (xy 131.13966 48.340108) (xy 131.139993 48.339807) (xy 131.139996 48.339803)
+				(xy 131.14 48.3398) (xy 131.140352 48.339411) (xy 131.143669 48.335772) (xy 131.143844 48.335559)
+				(xy 131.47 47.9758) (xy 131.762 47.5812) (xy 132.015 47.1598) (xy 132.225 46.7157) (xy 132.391 46.2532)
+				(xy 132.51 45.7766) (xy 132.582 45.2907) (xy 132.606 44.8) (xy 132.582 44.3093) (xy 132.51 43.8234)
+				(xy 132.391 43.3468) (xy 132.225 42.8843) (xy 132.015 42.4402) (xy 132.014997 42.440194) (xy 131.764457 42.022891)
+				(xy 131.764007 42.022073) (xy 131.762316 42.019315) (xy 131.761952 42.018715) (xy 131.761257 42.017757)
+				(xy 131.76075 42.017044) (xy 131.759896 42.015956) (xy 131.470003 41.624204) (xy 131.470002 41.624203)
+				(xy 131.47 41.6242) (xy 131.140739 41.261015) (xy 131.140124 41.260324) (xy 131.140002 41.2602)
+				(xy 130.776 40.930298) (xy 130.544334 40.758631) (xy 130.381001 40.6376) (xy 130.380991 40.637594)
+				(xy 130.380406 40.637243) (xy 130.009036 40.414509) (xy 129.981664 40.392237) (xy 129.973997 40.383924)
+				(xy 129.943016 40.321298) (xy 129.950811 40.251865) (xy 129.994836 40.197717) (xy 129.995799 40.197055)
+				(xy 130.046628 40.176739) (xy 130.04789 40.176537) (xy 130.067359 40.175) (xy 142.44817 40.175)
 			)
 		)
 	)
@@ -19579,7 +20352,7 @@
 				(xy 170.865677 76.569685) (xy 170.886319 76.586319) (xy 173.293681 78.993681) (xy 173.327166 79.055004)
 				(xy 173.33 79.081362) (xy 173.33 82) (xy 173.946561 82) (xy 174.0136 82.019685) (xy 174.059355 82.072489)
 				(xy 174.069299 82.141647) (xy 174.064492 82.162319) (xy 174.036446 82.248631) (xy 173.9995 82.481902)
-				(xy 173.9995 82.718097) (xy 174.036446 82.951368) (xy 174.109433 83.175996) (xy 174.190705 83.3355)
+				(xy 173.9995 82.718097) (xy 174.036446 82.951368) (xy 174.109433 83.175996) (xy 174.195121 83.344166)
 				(xy 174.216657 83.386433) (xy 174.355483 83.57751) (xy 174.355485 83.577512) (xy 174.522493 83.74452)
 				(xy 174.551632 83.76569) (xy 174.578885 83.78549) (xy 174.62155 83.840818) (xy 174.63 83.885808)
 				(xy 174.63 86.076) (xy 174.610315 86.143039) (xy 174.557511 86.188794) (xy 174.506 86.2) (xy 173.33 86.2)
