@@ -18,6 +18,10 @@ hardware:
     form_factor: nano
   core: v1
   heights:
+    J2: 8.6
+    J3: 8.6
+    J4: 8.6
+    J5: 8.6
     U3: 1.1
 interfaces:
   host:
