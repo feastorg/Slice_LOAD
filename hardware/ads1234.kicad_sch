@@ -1114,7 +1114,7 @@
 		)
 		(uuid "251b2c06-0966-4fba-8f10-17607ae69531")
 	)
-	(text "A0  A1	|	channel\n0	0	|	1\n0	1	|	2\n1	0	|	3\n1	1	|	4"
+	(text "A1  A0	|	channel\n0	0	|	1\n0	1	|	2\n1	0	|	3\n1	1	|	4"
 		(exclude_from_sim no)
 		(at 133.858 95.504 0)
 		(effects
@@ -1161,7 +1161,7 @@
 		)
 		(uuid "a84ea2d9-a540-4d80-a7c1-777e0f50c125")
 	)
-	(text "G0  G1	|	gain\n0	0	|	1\n0	1	|	2\n1	0	|	64\n1	1	|	128"
+	(text "G1  G0	|	gain\n0	0	|	1\n0	1	|	2\n1	0	|	64\n1	1	|	128"
 		(exclude_from_sim no)
 		(at 136.652 40.132 0)
 		(effects

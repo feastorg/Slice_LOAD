@@ -22,8 +22,8 @@ rate and power-down on digital pins and reads the conversions over SPI.
 ## Connections
 
 Four 5-position screw terminals (3.5 mm) on the right-hand edge, one per
-bridge. Each position is marked on the silkscreen: E+ and E- are the
-excitation (+5VA and GNDA), A+ and A- the bridge signal, SH the cable
+bridge. Each position is marked on the silkscreen, to the left of the
+terminal, with its channel (CH1-CH4). E+ and E- are the excitation (+5VA and GNDA), A+ and A- the bridge signal, SH the cable
 shield (GNDA). Two of the four are turned the other way, so pin 1 is not
 in the same place on each: wire by the silk labels. Top to bottom:
 
@@ -33,6 +33,41 @@ in the same place on each: wire by the silk labels. Top to bottom:
 | J5 | SH A+ A- E- E+ | bridge SIG4: pin 1 E+ (+5VA), 2 E- (GNDA), 3 A- (SIG4-), 4 A+ (SIG4+), 5 SH (GNDA) |
 | J4 | E+ E- A- A+ SH | bridge SIG3: pin 1 SH (GNDA), 2 A+ (SIG3+), 3 A- (SIG3-), 4 E- (GNDA), 5 E+ (+5VA) |
 | J2 | E+ E- A- A+ SH | bridge SIG1: pin 1 SH (GNDA), 2 A+ (SIG1+), 3 A- (SIG1-), 4 E- (GNDA), 5 E+ (+5VA) |
+
+### Wiring a load cell
+
+Wire with the slice's power off. Colours differ between makers: go by the cell's
+own sheet.
+
+- **4 wires:** excitation to E+ and E-, signal to A+ and A-. If the reading falls
+  as the load grows, swap A+ and A-.
+- **6 wires:** join sense+ to the excitation+ wire in E+, and sense- to the
+  excitation- wire in E-. The board has no sense inputs, so it does not correct
+  for the cable's resistance: calibrate with the cable that stays on.
+- **Shield:** to SH, at this end only. Leave it open at the cell, unless its maker
+  says otherwise. SH is the board's analog ground, not a separate earth.
+- **3 wires** (half bridges, single gauges) need completion resistors, which this
+  board does not have.
+
+The limits:
+
+- **Excitation is 5 V and fixed**, from U3 (+5VA). Use cells rated for at least
+  5 V. The ADC takes the same voltage as its reference, so the reading does not
+  depend on its exact value.
+- **Keep the four bridges under 100 mA in all.** Four of 350 Ω draw 57 mA. One of
+  120 Ω draws 42 mA, so two at most. U3 gives 150 mA, but at 100 mA from 12 V it
+  already loses 0.7 W, a rise of about 45 °C (63 °C/W, calculated).
+- **Range:** ±19.5 mV at a gain of 128 and ±39 mV at 64. At 5 V that takes cells of
+  up to 3.9 mV/V and 7.8 mV/V. At both gains, A+ and A- must stay between 1.5 V
+  and 3.5 V, as an ordinary bridge fed from E+ and E- does.
+- **Bridges only, fed only from E+ and E-.** Never connect a load cell transmitter
+  or amplifier (0-10 V, 4-20 mA) or a bridge with its own supply. The ADC's inputs
+  take no more than 0.3 V beyond its supply, and that is 0 V while the slice is
+  off. The 1 kΩ in each signal line limits the current, not the voltage.
+- **There is no excitation without the bus 12 V.** On USB alone the readings mean
+  nothing.
+- The four channels share one ground, joined to the bus ground. There is no
+  isolation.
 
 ## Nano pin map
 
@@ -52,8 +87,12 @@ in the same place on each: wire by the silk labels. Top to bottom:
 | D13 | SCK | ADS1234 serial clock |
 | A4 / A5 | I2C_DAT / I2C_CLK | bus I2C |
 
-The schematic's tables: G0/G1 = 00, 01, 10, 11 give a gain of 1, 2, 64,
-128; A0/A1 = 00, 01, 10, 11 select channel 1, 2, 3, 4.
+G1/G0 = 00, 01, 10, 11 give a gain of 1, 2, 64, 128; A1/A0 = 00, 01, 10, 11
+select channel 1, 2, 3, 4 (ADS1234 data sheet SBAS350G, Tables 8-3 and 8-2).
+
+At power-up and after every Nano reset, firmware must hold PWDN low until both
+supplies are up, then drive it high, low and high again, each step at least
+26 µs (section 8.4.5). The board has no pull-down on PWDN.
 
 ## Status
 
@@ -69,6 +108,12 @@ The schematic's tables: G0/G1 = 00, 01, 10, 11 give a gain of 1, 2, 64,
   follow-ups).
 
 ## Use
+
+**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
+Nano's +5V. From there current runs back through the buck (L1, then U1's
+internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
+the Loaf shares that bus, so one laptop port may try to power them all. Power
+the Loaf first, or take the Slice out.
 
 Firmware: none for this board yet. `firmware/sparkfun-firmware/` holds
 SparkFun's HX711 examples, which go with the earlier HX711 design in
