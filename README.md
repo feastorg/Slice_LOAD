@@ -12,10 +12,9 @@ rate and power-down on digital pins and reads the conversions over SPI.
 
 > **Warning: do not run the sketches in `firmware/sparkfun-firmware/` on this
 > board.** They are for an older HX711 board and drive D2 as a clock output. Here
-> D2 is the e-stop input, wired through 1 kΩ (R16) to the stop line that every
-> slice in the Loaf shares: a HIGH on D2 holds an open stop line at run, and a LOW
-> pulls a running line down, to a stop or to a level that slices may read either
-> way. There is no firmware for this board yet.
+> D2 is the e-stop input. The buffer U4 keeps them off the stop line that every
+> slice in the Loaf shares, but this Slice would no longer see a stop. There is
+> no firmware for this board yet.
 
 **Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_LOAD/)
 
@@ -76,7 +75,7 @@ The limits:
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
-| D2 | (E-stop) | E-stop input, LOW = stop: bus E_STOP through R16 (1k), 100k pull-down R17 |
+| D2 | (E-stop) | E-stop input, LOW = stop, through the buffer U4 |
 | D3 | INT | bus INT |
 | D4 | SYNC | bus SYNC |
 | D5 | LED | WS2812B status LED |
@@ -107,6 +106,8 @@ Clock D13 and read D12 in software.
   `BREAD Slice / Load Cell / Amplifier / SLC_LOAD / G3 r1 12-2026`.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits partly in front of D1.
+- Hand parts: A1 (Arduino A000005), D1, J1 (Sullins PPTC101LGBN-RC) and J2-J5 (4UCON 20223),
+  all on the front.
 - Tested: no bench records yet.
 - Known issues:
   [#2](https://github.com/feastorg/Slice_LOAD/issues/2) (r2: close the
@@ -123,10 +124,10 @@ Slices may lack this protection.
 
 Firmware: none for this board yet. `firmware/sparkfun-firmware/` holds
 SparkFun's HX711 examples, which go with the earlier HX711 design in
-`hardware-old/`, not with the ADS1234. Do not run them here: they drive the
-e-stop line (see the warning at the top).
+`hardware-old/`, not with the ADS1234. Do not run them here: they drive
+D2, the e-stop input (see the warning at the top).
 
-**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: one
-Slice that drives it high keeps every Slice running. Do not run example sketches that use
-pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
+**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: U4 keeps
+such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.
+Do not run example sketches that use pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
 ([Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input))
