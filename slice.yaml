@@ -1,5 +1,5 @@
-# slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.2'
+# slice.yaml: BREAD Slice manifest, schema 2.3 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.3'
 id: slice-load
 name: Load Cell Amplifier
 summary: 4-channel load cell / strain gauge amplifier slice using ADS1234.
@@ -17,6 +17,12 @@ hardware:
   mcu:
     form_factor: nano
   core: v1
+  heights:
+    J2: 8.6
+    J3: 8.6
+    J4: 8.6
+    J5: 8.6
+    U3: 1.1
 interfaces:
   host:
     address_default: null
