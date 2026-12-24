@@ -24,8 +24,10 @@ rate and power-down on digital pins and reads the conversions over SPI.
 Four 5-position screw terminals (3.5 mm) on the right-hand edge, one per
 bridge. Each position is marked on the silkscreen, to the left of the
 terminal, with its channel (CH1-CH4). E+ and E- are the excitation (+5VA and GNDA), A+ and A- the bridge signal, SH the cable
-shield (GNDA). Two of the four are turned the other way, so pin 1 is not
-in the same place on each: wire by the silk labels. Top to bottom:
+shield (GNDA). All four blocks face the edge and pin 1 is the lowest on each,
+but the signals run in opposite order on J3/J5 and J4/J2: wire by the silk
+labels. An unused or disconnected channel reads an unpredictable value, not
+zero. Top to bottom:
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
