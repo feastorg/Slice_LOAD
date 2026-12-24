@@ -98,6 +98,9 @@ pin, also while the Nano resets. At power-up and after every Nano reset, firmwar
 must wait until both supplies are up, 100 ms is ample, then drive PWDN high, low
 and high again, each step at least 26 µs (section 8.4.5).
 
+**Do not use the SPI peripheral or `SPI.begin()`:** D11 is PWDN and D10 is SPEED.
+Clock D13 and read D12 in software.
+
 ## Status
 
 - Built: not yet built. The silkscreen title reads
