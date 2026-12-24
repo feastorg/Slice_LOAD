@@ -10,6 +10,13 @@ rate and power-down on digital pins and reads the conversions over SPI.
 **Board:** S, 70 × 100 mm · **MCU:** Arduino Nano ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
+> **Warning: do not run the sketches in `firmware/sparkfun-firmware/` on this
+> board.** They are for an older HX711 board and drive D2 as a clock output. Here
+> D2 is the e-stop input, wired through 1 kΩ (R16) to the stop line that every
+> slice in the Loaf shares: a HIGH on D2 holds an open stop line at run, and a LOW
+> pulls a running line down, to a stop or to a level that slices may read either
+> way. There is no firmware for this board yet.
+
 **Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_LOAD/)
 
 ## Connections
@@ -65,7 +72,8 @@ The schematic's tables: G0/G1 = 00, 01, 10, 11 give a gain of 1, 2, 64,
 
 Firmware: none for this board yet. `firmware/sparkfun-firmware/` holds
 SparkFun's HX711 examples, which go with the earlier HX711 design in
-`hardware-old/`, not with the ADS1234. A sketch for this board must read
+`hardware-old/`, not with the ADS1234. Do not run them here: they drive the
+e-stop line (see the warning at the top). A sketch for this board must read
 the e-stop (D2 on a Nano) with no internal pull-up, as
 [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
 requires of a G3 board.
