@@ -125,7 +125,9 @@ the Loaf first, or take the Slice out.
 Firmware: none for this board yet. `firmware/sparkfun-firmware/` holds
 SparkFun's HX711 examples, which go with the earlier HX711 design in
 `hardware-old/`, not with the ADS1234. Do not run them here: they drive the
-e-stop line (see the warning at the top). A sketch for this board must read
-the e-stop (D2 on a Nano) with no internal pull-up, as
-[Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
-requires of a G3 board.
+e-stop line (see the warning at the top).
+
+**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: one
+Slice that drives it high keeps every Slice running. Do not run example sketches that use
+pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
+([Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input))
