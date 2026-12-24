@@ -60,10 +60,11 @@ The limits:
 - **Range:** ±19.5 mV at a gain of 128 and ±39 mV at 64. At 5 V that takes cells of
   up to 3.9 mV/V and 7.8 mV/V. At both gains, A+ and A- must stay between 1.5 V
   and 3.5 V, as an ordinary bridge fed from E+ and E- does.
-- **Bridges only, fed only from E+ and E-.** Never connect a load cell transmitter
-  or amplifier (0-10 V, 4-20 mA) or a bridge with its own supply. The ADC's inputs
-  take no more than 0.3 V beyond its supply, and that is 0 V while the slice is
-  off. The 1 kΩ in each signal line limits the current, not the voltage.
+- **Bridges only, fed only from E+ and E-. Never connect a load cell transmitter or
+  amplifier (0-10 V, 4-20 mA), or a bridge with its own supply: 12 V on A+ or A-
+  can destroy the ADC.** Each signal line has only 1 kΩ in front of the ADC, no
+  clamp. 12 V then puts about 6 mA into the ADC with the slice on and about 11 mA
+  with it off, where its absolute maximum is 10 mA (calculated).
 - **There is no excitation without the bus 12 V.** On USB alone the readings mean
   nothing.
 - The four channels share one ground, joined to the bus ground. There is no
@@ -90,9 +91,10 @@ The limits:
 G1/G0 = 00, 01, 10, 11 give a gain of 1, 2, 64, 128; A1/A0 = 00, 01, 10, 11
 select channel 1, 2, 3, 4 (ADS1234 data sheet SBAS350G, Tables 8-3 and 8-2).
 
-At power-up and after every Nano reset, firmware must hold PWDN low until both
-supplies are up, then drive it high, low and high again, each step at least
-26 µs (section 8.4.5). The board has no pull-down on PWDN.
+R18 (22k) holds PWDN low, and the ADC in power-down, until firmware drives the
+pin, also while the Nano resets. At power-up and after every Nano reset, firmware
+must wait until both supplies are up, 100 ms is ample, then drive PWDN high, low
+and high again, each step at least 26 µs (section 8.4.5).
 
 ## Status
 
