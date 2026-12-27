@@ -13,8 +13,8 @@ rate and power-down on digital pins and reads the conversions over SPI.
 > **Warning: do not run the sketches in `firmware/sparkfun-firmware/` on this
 > board.** They are for an older HX711 board and drive D2 as a clock output. Here
 > D2 is the e-stop input. The buffer U4 keeps them off the stop line that every
-> slice in the Loaf shares, but this Slice would no longer see a stop. There is
-> no firmware for this board yet.
+> slice in the Loaf shares, but this Slice would no longer see a stop. The only
+> sketch for this board is `firmware/src/main.cpp`.
 
 **Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_LOAD/)
 
@@ -122,7 +122,12 @@ most), so it stays off while only USB feeds the Slice. USB still puts about 4 V 
 unpowered Loaf: do not plug USB into a Slice there. Unplug it before you switch the Loaf off: other
 Slices may lack this protection.
 
-Firmware: none for this board yet. `firmware/sparkfun-firmware/` holds
+Firmware: `firmware/src/` holds a test sketch for the bench. It prints each reading
+as a percentage of full scale and the e-stop input, and sets the channel, the gain
+and the rate on single characters. [Testing](docs/testing.md) uses it. It does no
+calibration, and it has not run on hardware.
+
+`firmware/sparkfun-firmware/` holds
 SparkFun's HX711 examples, which go with the earlier HX711 design in
 `hardware-old/`, not with the ADS1234. Do not run them here: they drive
 D2, the e-stop input (see the warning at the top).

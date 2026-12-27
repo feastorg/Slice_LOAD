@@ -8,16 +8,23 @@ description: "First power-up and first checks for the load cell amplifier."
 The board is not built, so nothing has been measured. If a step fails, switch off, do what it says, and
 repeat it before you go on. Values marked "calculated" are mine.
 
-- **Sketch:** there is no firmware for this board yet. **Do not load the sketches in
-  `firmware/sparkfun-firmware/`:** they are for another board and drive the e-stop input. Steps 1 to 6 need
-  none. Steps 7 to 11 need a short test sketch:
-  - The Nano's D6 to D11 and D13 are outputs, LOW first. D2 and D12 are plain inputs, **no pull-ups**. No
-    `SPI.begin()`. D5 drives the LED: red while D2 is LOW, else green.
-  - 100 ms after the start, D11 goes HIGH, LOW and HIGH again, 1 ms apart. Then, each time D12 goes LOW: 24
-    clocks on D13, D12 read after each rising edge, highest bit first, two's complement, and a 25th clock.
-  - It prints the channel, the gain, D2 and the code as a percentage of 2²³. The characters `1` to `4` set
-    the channel (D9 and D8: 00, 01, 10, 11), `h` and `f` a gain of 64 or 128 (D6 HIGH, D7 LOW or HIGH), `s`
-    toggles D10, the rate. It starts at channel 1, 128 and 10 readings a second.
+- **The test sketch** is in `firmware/src/`, for steps 5 to 11. Load it from the repo's root:
+  `pio run -d firmware -t upload`, then `pio device monitor -d firmware`, 115200 baud. It has not run on a
+  board. **Do not load the sketches in `firmware/sparkfun-firmware/`:** they are for another board and drive
+  the e-stop input.
+  - It prints a line for each reading, such as `CH1 x128 D2=0 60.02 %`: the channel, the gain, D2, where 0
+    is stop, and the ADC's code as a percentage of 2²³, not averaged. It starts at channel 1, a gain of 128
+    and 10 readings a second.
+  - Single characters: `1` to `4` set the channel, `h` and `f` a gain of 64 or 128, and `s` changes between
+    10 and 80 readings a second. After each of them the lines stop for up to a second: it leaves out the
+    four readings in which the ADC still settles.
+  - `NO DATA, D12 stays HIGH` (or `LOW`) once a second in place of the percentage: the ADC does not answer.
+    That is no reading.
+  - D1 is blue for a second after a reset, then red while D2 is 0 and green while it is 1. **Without the
+    stop lead `D2=0` and red are right.** Opening the monitor usually resets the Nano, and the settings with
+    it.
+  - On the desk, with the Nano alone, `NO DATA, D12 stays HIGH` and any `D2` are right. In the board on
+    USB alone the ADC has no analog supply: `NO DATA` or any percentage is right.
 - **You need** a 5 V Nano, and two 1 × 15 sockets for it, soldered in its place; a 12 V bench supply with a
   current limit and an output switch; a meter; an oscilloscope; 100 Ω, 1 W; two of 1 kΩ 1 % and one of 4.7 Ω
   1 % for the **test bridge**; the **stop lead**, a wire with 1 kΩ and a switch in it; a load cell for 5 V
@@ -68,7 +75,7 @@ beside the plus, is the bus clock: 12 V must not touch it.
 ## USB and 12 V together
 
 5. Switch off, and put the Nano in, its USB socket over the word "USB". Load the test sketch, the 12 V still
-   off: +5V reads 4.3 to 5.0 V. The LED is red.
+   off: +5V reads 4.3 to 5.0 V. The LED is red, and lines come.
    - Less, or something warm: USB out, back to step 2. LED dark: check D1.
 6. 12 V limit 0.3 A. Oscilloscope on +5V, single shot, trigger at 5.3 V. Switch the 12 V on with USB in: the
    peak stays under 5.5 V, and +5V then reads 4.9 to 5.1 V. This once: normally the 12 V comes first. Switch
@@ -78,15 +85,17 @@ beside the plus, is the bus clock: 12 V must not touch it.
 
 ## Functions and e-stop
 
-From here on: 12 V on first, then USB. On USB alone the readings mean nothing. An open channel reads
-anything.
+From here on: 12 V on first, then USB. If the 12 V came later or was gone for a moment, press the Nano's
+reset button: the ADC needs its start sequence with both supplies up. Without it the lines can look right
+and be wrong. On USB alone the readings mean nothing. An open channel reads anything.
 
 7. **The test bridge** takes the place of a load cell and cannot be broken: `E+` – 1 kΩ – `A+` – 4.7 Ω –
    `A-` – 1 kΩ – `E-`. Put it on CH1, everything off. Switch on, `1`: 58.5 to 61.5 % at a gain of 128,
    whatever the exact +5 V, and `h`: 29 to 31 % at 64. `f` again. `s`: 80 lines a second instead of 10, the
    same value.
-   - The same with the sign turned: `A+` and `A-` are swapped. 100 %: a wire of the bridge is off. No lines:
-     D12 never goes LOW. Check R14, R15 and R18, and the start of the sketch. Half or double: the gain pins.
+   - The same with the sign turned: `A+` and `A-` are swapped. 100 %: a wire of the bridge is off. Half or
+     double: the gain pins.
+   - `NO DATA`: press the Nano's reset button once. If it stays, check R14, R15 and R18, and U2's soldering.
    - Switch off, move it to CH2, and send `2`. Then CH3 and CH4. Each reads the same within 0.5 %. The
      channels beside it do not follow, or the channel pins are wrong.
 8. **Zero.** On the last channel, switched off, a wire in place of the 4.7 Ω: −0.5 to 0.5 %. Then switch
