@@ -12,4 +12,4 @@ ADS1234 board:
   no longer sees a stop.
 - D3 is bus INT, not an HX711's data.
 
-They read no load cell here. There is no firmware for the ADS1234 board yet.
+They read no load cell here. The sketch for the ADS1234 board is `firmware/src/main.cpp`.
