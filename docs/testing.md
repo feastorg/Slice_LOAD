@@ -34,8 +34,9 @@ repeat it before you go on. Values marked "calculated" are mine.
 
 ## Before power
 
-1. **Look.** Lay the board on something that does not conduct, with the Nano out of its socket. D1 shines
-   out over the nearest board edge, and its pin 1 is at the end nearer the bus socket.
+1. **Look.** Lay the board on something that does not conduct, with the Nano out of its socket. D2, C18 and
+   C19 stay empty. D1 shines out over the nearest board edge, and its pin 1 is at the end nearer the bus
+   socket.
 2. **Measure,** meter on ohms. A climbing reading can take a minute.
 
    | Red lead | Black lead | Good | If not |
@@ -45,7 +46,8 @@ repeat it before you go on. Values marked "calculated" are mine.
    | U1 pin 1 (back, at `*`), on the pin itself | +5V | under 1 Ω | solder it: without it +5V can rise far above 5 V |
    | `E+` of CH1 | GND | climbs above 10 kΩ | near 0: a short at a terminal, C14 or U2 |
    | `E+` of CH1 | `E+` of CH2, CH3 and CH4 | under 1 Ω | a terminal is badly soldered |
-   | each `A+` and `A-` | GND, then `E+` | above 10 kΩ | near 0: a short at that terminal or at U2 |
+   | each `A+` and `A-` | GND | climbs above 10 kΩ | near 0: a short at that terminal or at U2 |
+   | `E+` of CH1 | each `A+` and `A-` | climbs above 10 kΩ | near 0: the same. The leads this way round: turned, a good board reads a diode |
 
 ## First power
 
