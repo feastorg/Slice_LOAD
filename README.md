@@ -108,7 +108,7 @@ Clock D13 and read D12 in software.
   hand parts; a break-off tab sits partly in front of D1.
 - Hand parts: A1 (Arduino A000005), D1, J1 (Sullins PPTC101LGBN-RC) and J2-J5 (4UCON 20223),
   all on the front.
-- Tested: no bench records yet.
+- Tested: no bench records yet. The first power-up is in [Testing](docs/testing.md).
 - Known issues:
   [#2](https://github.com/feastorg/Slice_LOAD/issues/2) (r2: close the
   GND slots under the ADC bus and finish the excitation feed),
