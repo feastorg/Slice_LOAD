@@ -10,8 +10,7 @@ repeat it before you go on. Values marked "calculated" are mine.
 
 - **The test sketch** is in `firmware/src/`, for steps 5 to 11. Load it from the repo's root:
   `pio run -d firmware -t upload`, then `pio device monitor -d firmware`, 115200 baud. It has not run on a
-  board. **Do not load the sketches in `firmware/sparkfun-firmware/`:** they are for another board and drive
-  the e-stop input.
+  board.
   - It prints a line for each reading, such as `CH1 x128 D2=0 60.02 %`: the channel, the gain, D2, where 0
     is stop, and the ADC's code as a percentage of 2²³, not averaged. It starts at channel 1, a gain of 128
     and 10 readings a second.
